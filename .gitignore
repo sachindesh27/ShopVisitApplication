@@ -1,0 +1,37 @@
+# Gradle and Kotlin build output
+.gradle/
+.gradle-home/
+.kotlin/
+build/
+**/build/
+.cxx/
+.externalNativeBuild/
+
+# Android Studio and local SDK configuration
+local.properties
+.idea/
+*.iml
+
+# Generated Android packages and reports
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+output-metadata.json
+
+# Local credentials and service configuration
+*.jks
+*.keystore
+*.p12
+*.pem
+keystore.properties
+secrets.properties
+google-services.json
+crashlytics.properties
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
