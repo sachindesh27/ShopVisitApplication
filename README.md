@@ -26,3 +26,8 @@ Dependency versions are centralized in `gradle/libs.versions.toml`.
 | :---: | :---: | :---: |
 | <img src="https://github.com/user-attachments/assets/82c013d6-e9fb-4664-9d85-384dec876fc6" width="250" alt="Empty Screen" /> | <img src="https://github.com/user-attachments/assets/700b5537-5a39-4fa6-bc7f-1342000a4558" width="250" alt=" Visit List Screen" /> | <img src="https://github.com/user-attachments/assets/b49ea4c8-ec1e-4ef2-99e9-26b7157b65fd" width="250" alt="Add Visit Screen" /> |
 
+
+
+https://github.com/user-attachments/assets/750a97c0-c620-4d88-a8ce-217cc0286cbf
+
+
