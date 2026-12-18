@@ -19,3 +19,10 @@ The sync and retry behavior has unit tests in `app/src/test/java/com/example/sho
 - `work`: Hilt-enabled WorkManager worker
 
 Dependency versions are centralized in `gradle/libs.versions.toml`.
+
+
+
+| Empty Screen | Visit List Screen | Add Visit Screen |
+| :---: | :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/82c013d6-e9fb-4664-9d85-384dec876fc6" width="250" alt="Empty Screen" /> | <img src="https://github.com/user-attachments/assets/700b5537-5a39-4fa6-bc7f-1342000a4558" width="250" alt=" Visit List Screen" /> | <img src="https://github.com/user-attachments/assets/b49ea4c8-ec1e-4ef2-99e9-26b7157b65fd" width="250" alt="Add Visit Screen" /> |
+
